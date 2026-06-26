@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="number">0</h1>
+    <button id="add">add</button>
+    <script>
+        let count = 0;
+        const number = document.getElementById("number")
+        const btn = document.getElementById("add")
+
+        btn.addEventListener("click", () => {
+            count++;
+            number.innerHTML = count
+            
+        })
+
+    </script>
+</body>
+
+</html>
